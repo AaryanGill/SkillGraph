@@ -1,0 +1,99 @@
+{
+  "Software Engineer": {
+    "Data Structures": { "deps": [], "hours": 40, "resources": [{ "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/data-structures/" }, { "name": "Programiz", "url": "https://www.programiz.com/dsa" }] },
+    "Algorithms": { "deps": ["Data Structures"], "hours": 60, "resources": [{ "name": "Abdul Bari (YouTube)", "url": "https://www.youtube.com/@abdul_bari" }] },
+    "Git & GitHub": { "deps": [], "hours": 15, "resources": [{ "name": "Git Docs", "url": "https://git-scm.com/doc" }] },
+    "System Design": { "deps": ["Algorithms"], "hours": 50, "resources": [{ "name": "Grokking System Design", "url": "https://www.designgurus.io/course/grokking-system-design-interview" }] },
+    "SQL Databases": { "deps": ["Data Structures"], "hours": 30, "resources": [{ "name": "SQLZoo", "url": "https://sqlzoo.net/" }] },
+    "REST APIs": { "deps": ["Git & GitHub"], "hours": 25, "resources": [{ "name": "MDN Web Docs", "url": "https://developer.mozilla.org/en-US/docs/Glossary/REST" }] },
+    "Unit Testing": { "deps": ["Git & GitHub"], "hours": 20, "resources": [{ "name": "Jest Documentation", "url": "https://jestjs.io/" }] }
+  },
+  "Core CSE Subjects": {
+    "C Programming": { "deps": [], "hours": 30, "resources": [{ "name": "C Programming Guide", "url": "https://www.learn-c.org/" }] },
+    "Digital Logic": { "deps": [], "hours": 25, "resources": [{ "name": "Digital Logic Tutorial", "url": "https://www.tutorialspoint.com/digital_circuits/index.htm" }] },
+    "Data Structures": { "deps": ["C Programming"], "hours": 45, "resources": [{ "name": "mycodeschool", "url": "https://www.youtube.com/user/mycodeschool" }] },
+    "Operating Systems": { "deps": ["Data Structures"], "hours": 50, "resources": [{ "name": "OS Fundamentals", "url": "https://www.geeksforgeeks.org/operating-systems/" }] },
+    "DBMS": { "deps": ["Data Structures"], "hours": 40, "resources": [{ "name": "Database Docs", "url": "https://www.javatpoint.com/dbms-tutorial" }] },
+    "Computer Networks": { "deps": ["Operating Systems"], "hours": 45, "resources": [{ "name": "Networking Guide", "url": "https://www.freecodecamp.org/news/introduction-to-computer-networking/" }] },
+    "Theory of Computation": { "deps": ["Digital Logic"], "hours": 50, "resources": [{ "name": "TOC Lectures", "url": "https://nptel.ac.in/courses/106/104/106104028/" }] },
+    "Compiler Design": { "deps": ["Theory of Computation"], "hours": 55, "resources": [{ "name": "Compiler Basics", "url": "https://www.geeksforgeeks.org/introduction-of-compiler-design/" }] }
+  },
+  "DSA Expert": {
+    "C++ or Java": { "deps": [], "hours": 30, "resources": [{ "name": "Language Docs", "url": "https://en.cppreference.com/" }] },
+    "Arrays & Strings": { "deps": ["C++ or Java"], "hours": 20, "resources": [{ "name": "LeetCode Patterns", "url": "https://leetcode.com/discuss/general-discussion/458695/dynamic-programming-patterns" }] },
+    "Recursion": { "deps": ["C++ or Java"], "hours": 25, "resources": [{ "name": "Recursion Tutorial", "url": "https://www.geeksforgeeks.org/recursion/" }] },
+    "Linked Lists": { "deps": ["Arrays & Strings"], "hours": 30, "resources": [{ "name": "LL Guide", "url": "https://visualgo.net/en/list" }] },
+    "Stacks & Queues": { "deps": ["Linked Lists"], "hours": 25, "resources": [{ "name": "Queue Visualizer", "url": "https://visualgo.net/en/stack" }] },
+    "Trees & Graphs": { "deps": ["Recursion", "Stacks & Queues"], "hours": 60, "resources": [{ "name": "Graph Theory", "url": "https://www.youtube.com/watch?v=09_LlHjoEiY" }] },
+    "Dynamic Programming": { "deps": ["Trees & Graphs"], "hours": 70, "resources": [{ "name": "DP Masterclass", "url": "https://www.youtube.com/watch?v=oBt53YbR9Kk" }] }
+  },
+  "ML Engineer": {
+    "Python": { "deps": [], "hours": 20, "resources": [{ "name": "Kaggle Guide", "url": "https://www.youtube.com/watch?v=GetStartedWithKaggle" }] },
+    "NumPy": { "deps": ["Python"], "hours": 15, "resources": [{ "name": "NumPy Quickstart", "url": "https://numpy.org/doc/stable/user/quickstart.html" }] },
+    "Pandas": { "deps": ["Python"], "hours": 20, "resources": [{ "name": "Pandas Map/Apply Docs", "url": "https://pandas.pydata.org/docs/" }] },
+    "Scikit-learn": { "deps": ["NumPy", "Pandas"], "hours": 45, "resources": [{ "name": "Sklearn Docs", "url": "https://scikit-learn.org/" }] },
+    "TensorFlow": { "deps": ["Python"], "hours": 60, "resources": [{ "name": "TF Tutorials", "url": "https://www.tensorflow.org/tutorials" }] },
+    "Deep Learning": { "deps": ["TensorFlow"], "hours": 80, "resources": [{ "name": "Deep Learning Specialization", "url": "https://www.deeplearning.ai/" }] },
+    "MLOps": { "deps": ["Docker"], "hours": 50, "resources": [{ "name": "MLOps Guide", "url": "https://ml-ops.org/" }] },
+    "Docker": { "deps": [], "hours": 25, "resources": [{ "name": "Docker Basics", "url": "https://docs.docker.com/get-started/" }] }
+  },
+  "Data Scientist": {
+    "Python": { "deps": [], "hours": 20, "resources": [{ "name": "Python for Data Science", "url": "https://www.datacamp.com/" }] },
+    "Statistics": { "deps": [], "hours": 35, "resources": [{ "name": "StatQuest", "url": "https://www.youtube.com/c/joshstarmer" }] },
+    "EDA": { "deps": ["Python", "Statistics"], "hours": 40, "resources": [{ "name": "EDA Guide", "url": "https://www.kaggle.com/learn/data-visualization" }] },
+    "SQL": { "deps": [], "hours": 25, "resources": [{ "name": "Mode SQL", "url": "https://mode.com/sql-tutorial/" }] },
+    "Machine Learning": { "deps": ["EDA"], "hours": 60, "resources": [{ "name": "ML Course", "url": "https://www.coursera.org/learn/machine-learning" }] },
+    "Data Visualization": { "deps": ["Python"], "hours": 20, "resources": [{ "name": "Matplotlib/Seaborn Docs", "url": "https://seaborn.pydata.org/" }] }
+  },
+  "Full Stack Developer": {
+    "HTML/CSS": { "deps": [], "hours": 20, "resources": [{ "name": "W3Schools", "url": "https://www.w3schools.com/" }] },
+    "JavaScript": { "deps": [], "hours": 40, "resources": [{ "name": "Eloquent JS", "url": "https://eloquentjavascript.net/" }] },
+    "React": { "deps": ["JavaScript"], "hours": 50, "resources": [{ "name": "React Docs", "url": "https://react.dev/" }] },
+    "Node.js": { "deps": ["JavaScript"], "hours": 40, "resources": [{ "name": "Node Guide", "url": "https://nodejs.org/en/docs/guides" }] },
+    "Express": { "deps": ["Node.js"], "hours": 20, "resources": [{ "name": "Express Docs", "url": "https://expressjs.com/" }] },
+    "MongoDB": { "deps": ["Node.js"], "hours": 30, "resources": [{ "name": "MongoDB University", "url": "https://university.mongodb.com/" }] }
+  },
+  "Cloud Engineer": {
+    "Linux": { "deps": [], "hours": 30, "resources": [{ "name": "Linux Journey", "url": "https://linuxjourney.com/" }] },
+    "Networking": { "deps": [], "hours": 30, "resources": [{ "name": "CompTIA Network+", "url": "https://www.professormesser.com/" }] },
+    "AWS": { "deps": ["Linux", "Networking"], "hours": 65, "resources": [{ "name": "AWS Training", "url": "https://explore.skillbuilder.aws/" }] },
+    "Docker": { "deps": ["Linux"], "hours": 25, "resources": [{ "name": "Play with Docker", "url": "https://labs.play-with-docker.com/" }] },
+    "Kubernetes": { "deps": ["Docker"], "hours": 55, "resources": [{ "name": "K8s Basics", "url": "https://kubernetes.io/docs/tutorials/" }] },
+    "Terraform": { "deps": ["AWS"], "hours": 40, "resources": [{ "name": "HashiCorp Learn", "url": "https://learn.hashicorp.com/terraform" }] }
+  },
+  "Cybersecurity Analyst": {
+    "Networking": { "deps": [], "hours": 40, "resources": [{ "name": "Network Security", "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html" }] },
+    "Linux": { "deps": [], "hours": 30, "resources": [{ "name": "OverTheWire", "url": "https://overthewire.org/wargames/bandit/" }] },
+    "Ethical Hacking": { "deps": ["Networking", "Linux"], "hours": 60, "resources": [{ "name": "TryHackMe", "url": "https://tryhackme.com/" }] },
+    "Penetration Testing": { "deps": ["Ethical Hacking"], "hours": 55, "resources": [{ "name": "HackTheBox", "url": "https://www.hackthebox.com/" }] },
+    "Cryptography": { "deps": [], "hours": 40, "resources": [{ "name": "Crypto101", "url": "https://www.crypto101.io/" }] }
+  },
+  "Blockchain Developer": {
+    "Cryptography": { "deps": [], "hours": 40, "resources": [{ "name": "Blockchain Basics", "url": "https://www.ibm.com/topics/blockchain" }] },
+    "Solidity": { "deps": ["JavaScript"], "hours": 50, "resources": [{ "name": "CryptoZombies", "url": "https://cryptozombies.io/" }] },
+    "Smart Contracts": { "deps": ["Solidity"], "hours": 40, "resources": [{ "name": "OpenZeppelin", "url": "https://docs.openzeppelin.com/" }] },
+    "Ethereum": { "deps": ["Smart Contracts"], "hours": 35, "resources": [{ "name": "EthDev Guide", "url": "https://ethereum.org/en/developers/" }] },
+    "Web3.js": { "deps": ["Ethereum"], "hours": 30, "resources": [{ "name": "Web3 Docs", "url": "https://web3js.readthedocs.io/" }] }
+  },
+  "IoT Engineer": {
+    "C/C++": { "deps": [], "hours": 35, "resources": [{ "name": "Arduino Language", "url": "https://www.arduino.cc/reference/en/" }] },
+    "Embedded Systems": { "deps": ["C/C++"], "hours": 50, "resources": [{ "name": "Embedded Guide", "url": "https://www.embedded.com/" }] },
+    "Microcontrollers": { "deps": ["Embedded Systems"], "hours": 40, "resources": [{ "name": "ESP32 Tutorials", "url": "https://randomnerdtutorials.com/" }] },
+    "MQTT Protocol": { "deps": ["Networking"], "hours": 25, "resources": [{ "name": "MQTT Essentials", "url": "https://www.hivemq.com/mqtt-essentials/" }] },
+    "IoT Cloud Integration": { "deps": ["AWS", "MQTT Protocol"], "hours": 50, "resources": [{ "name": "AWS IoT Core", "url": "https://aws.amazon.com/iot-core/" }] }
+  },
+  "Game Developer": {
+    "C#": { "deps": [], "hours": 40, "resources": [{ "name": "C# for Games", "url": "https://learn.microsoft.com/en-us/training/paths/csharp-first-steps/" }] },
+    "Unity Engine": { "deps": ["C#"], "hours": 85, "resources": [{ "name": "Unity Learn", "url": "https://learn.unity.com/" }] },
+    "Game Physics": { "deps": ["Unity Engine"], "hours": 45, "resources": [{ "name": "Physics Guide", "url": "https://docs.unity3d.com/Manual/PhysicsSection.html" }] },
+    "3D Modeling": { "deps": [], "hours": 65, "resources": [{ "name": "Blender Guru", "url": "https://www.youtube.com/user/AndrewPPrice" }] },
+    "Multiplayer Logic": { "deps": ["Networking"], "hours": 55, "resources": [{ "name": "Mirror Networking", "url": "https://mirror-networking.gitbook.io/docs" }] }
+  },
+  "Big Data Engineer": {
+    "Java": { "deps": [], "hours": 40, "resources": [{ "name": "Java Mastery", "url": "https://dev.java/" }] },
+    "Hadoop": { "deps": ["Java"], "hours": 65, "resources": [{ "name": "Hadoop Docs", "url": "https://hadoop.apache.org/" }] },
+    "Spark": { "deps": ["Hadoop"], "hours": 55, "resources": [{ "name": "Spark Guide", "url": "https://spark.apache.org/docs/latest/index.html" }] },
+    "Kafka": { "deps": ["Java"], "hours": 45, "resources": [{ "name": "Kafka Fundamentals", "url": "https://kafka.apache.org/documentation/" }] },
+    "NoSQL": { "deps": ["DBMS"], "hours": 35, "resources": [{ "name": "NoSQL Database Guide", "url": "https://www.mongodb.com/nosql-explained" }] }
+  }
+}
